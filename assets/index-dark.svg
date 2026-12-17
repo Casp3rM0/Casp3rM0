@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="288" viewBox="0 0 360 288" role="img" aria-label="File index · 生成文件清单">
+  <style>
+    text { fill: #F1EADF; font-family: Georgia, "Times New Roman", serif }
+    .zh { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; fill: #CDC5BA }
+    .mono { font-family: "SFMono-Regular", Consolas, monospace; fill: #CDC5BA }
+    .ink { fill: #F1EADF }
+    .paper { fill: #252421 }
+    .white { fill: #32302C }
+    .lid { fill: #403D37 }
+    .tint { fill: #713F2D }
+    .clay { fill: #EC906D }
+    .line { fill: none; stroke: #F1EADF; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round }
+    .thin { stroke-width: 2 }
+    .accent { stroke: #EC906D }
+    .rule { stroke: #645E55 }
+    @media (max-width: 178px) {
+      .mono, .zh {display: none}
+      text.label {font-size:51px}
+      .mini {display:block}
+    }
+  </style>
+
+  <rect width="360" height="288" rx="18" class="paper"/>
+  <text class="mono" font-size="15" x="22" y="32" letter-spacing="1.1">Shell</text>
+  <path class="line accent" d="M319 40l18 -18m-16 0h16v16"/>
+  <g class="line" transform="translate(180 105)">
+
+    <!-- Folder with a little terminal -->
+    <path class="clay" d="M-78 36 -83 -40Q-84 -48 -74 -49L-38 -52Q-31 -52 -25 -42L-20 -36 51 -39Q59 -39 60 -31L59 39Z"/>
+    <g transform="rotate(7 0 0)">
+      <path class="white" d="M-41 -55 24 -55 47 -32V35H-41Z"/>
+      <path d="M24 -55 0 -55M24 -55v23h23 M-25 -34h30M-26 -20H17"/>
+    </g>
+    <path class="tint" d="M-76 49 -71 -5Q-70 -13 -62 -13L57 -17Q68 -18 66 -8L57 43Q56 51 49 51L-68 55Q-76 55 -76 49Z"/>
+    <g transform="rotate(-3 40 40)">
+      <rect x="-4" y="3" width="82" height="59" class="ink" rx="7"/>
+      <path d="M12 19 27 32 12 44 M36 44H58" style="stroke-width:4;stroke:#252421" color="inherit"/>
+    </g>
+    <path class="thin" d="M-97 64h44 M-42 64h16 M92 59h7"/>
+    <path class="accent" d="M80 -36l7 -13M89 -26l15 -4 M-100 8v18m-9 -9h18"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="180" y="218" font-size="34" class="label" letter-spacing="-.8">File index</text>
+    <text x="180" y="256" font-size="20" class="zh" letter-spacing=".3">生成文件清单</text>
+  </g>
+  <text class="mini" display="none" x="180" y="268" text-anchor="middle" font-size="39">文件清单</text>
+</svg>

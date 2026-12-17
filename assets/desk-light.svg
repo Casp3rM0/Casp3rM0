@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="87" viewBox="0 0 1080 87" role="img" aria-label="On my desk · 桌上的小工具">
+  <style>
+    text { fill: #282620; font-family: Georgia, "Times New Roman", serif }
+    .zh { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; fill: #635F57 }
+    .mono { font-family: "SFMono-Regular", Consolas, monospace; fill: #635F57 }
+    .ink { fill: #282620 }
+    .paper { fill: #F7F4ED }
+    .white { fill: #FFFEF9 }
+    .lid { fill: #EAE5DB }
+    .tint { fill: #F1CCB9 }
+    .clay { fill: #CE6948 }
+    .line { fill: none; stroke: #282620; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round }
+    .thin { stroke-width: 2 }
+    .accent { stroke: #CE6948 }
+    .rule { stroke: #DCD6CC }
+    @media (max-width: 530px) {
+      .line.rule { display: none }
+      .heading { transform: translate(0px,-21px) scale(1.49) }
+      .zh {font-size:29px}
+    }
+  </style>
+
+  <g class="heading"><g class="line accent" transform="translate(18 46)" style="stroke-width:4.6"><path d="M-13 1 13 -1 M-1 -13 1 13 M-8 11 9 -11 M-11 -8 11 8"/></g>
+  <text x="52" y="59" font-size="43" letter-spacing="-1.4">On my <tspan font-style="italic">desk</tspan></text>
+  <text x="293" y="56" font-size="22" class="zh" letter-spacing="1.2">桌上的小工具</text>
+  <path class="line rule thin" d="M470 48Q745 46 1076 48"/>
+</g></svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="288" viewBox="0 0 360 288" role="img" aria-label="Link clipper · 网页转 Markdown 链接">
+  <style>
+    text { fill: #F1EADF; font-family: Georgia, "Times New Roman", serif }
+    .zh { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; fill: #CDC5BA }
+    .mono { font-family: "SFMono-Regular", Consolas, monospace; fill: #CDC5BA }
+    .ink { fill: #F1EADF }
+    .paper { fill: #252421 }
+    .white { fill: #32302C }
+    .lid { fill: #403D37 }
+    .tint { fill: #713F2D }
+    .clay { fill: #EC906D }
+    .line { fill: none; stroke: #F1EADF; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round }
+    .thin { stroke-width: 2 }
+    .accent { stroke: #EC906D }
+    .rule { stroke: #645E55 }
+    @media (max-width: 178px) {
+      .mono, .zh {display: none}
+      text.label {font-size:51px}
+      .mini {display:block}
+    }
+  </style>
+
+  <rect width="360" height="288" rx="18" class="paper"/>
+  <text class="mono" font-size="15" x="22" y="32" letter-spacing="1.1">JavaScript</text>
+  <path class="line accent" d="M319 40l18 -18m-16 0h16v16"/>
+  <g class="line" transform="translate(180 105)">
+
+    <!-- Browser and pointer -->
+    <g transform="rotate(-6)">
+      <rect x="-72" y="-52" width="129" height="97" rx="9" class="white"/>
+      <path class="tint" d="M-72 -31V-43Q-72 -52 -63 -52H48Q57 -52 57 -43V-31Z"/>
+      <path class="thin" d="M-59 -42h1m8 0h1m8 0h1" style="stroke-width:4"/>
+      <g transform="rotate(-32 -11 6)">
+        <path d="M-15 -6H-29a12 12 0 0 0 0 24h14 M-5 -6H9a12 12 0 0 1 0 24H-5 M-27 6H6" style="stroke-width:4.2"/>
+      </g>
+    </g>
+    <path class="clay" d="M25 7 80 32 57 38 72 60 58 69 43 46 29 64Z"/>
+    <path class="thin" d="M-82 62q39 2 89 -1 M-96 62h5 M18 -1l-8 -8m19 5 1 -12M13 10 2 11"/>
+    <path class="accent" d="M-98 -40v20m-10 -10h20 M-90 -57v5m-3 -2h6 M78 -27q0 13 11 14 -11 1 -12 15 -1 -14 -11 -15Q76 -15 78 -27Z"/>
+  </g>
+  <g text-anchor="middle">
+    <text x="180" y="218" font-size="34" class="label" letter-spacing="-.8">Link clipper</text>
+    <text x="180" y="256" font-size="20" class="zh" letter-spacing=".3">网页转 Markdown 链接</text>
+  </g>
+  <text class="mini" display="none" x="180" y="268" text-anchor="middle" font-size="39">复制链接</text>
+</svg>
