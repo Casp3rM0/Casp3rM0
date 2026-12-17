@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="344" viewBox="0 0 1080 344" role="img" aria-labelledby="title desc">
+  <title id="title">Hi, I’m Poco. 你好，我是 Poco。</title>
+  <desc id="desc">Casp3rM0 — A little ghost wears headphones and writes code beside a potted plant.</desc>
+  <style>
+    .ink { fill: #F1EADF }
+    .soft { fill: #CDC5BA }
+    .clay { fill: #EC906D }
+    .paper { fill: #252421 }
+    .ghost { fill: #32302C }
+    .line { fill: none; stroke: #F1EADF; stroke-width: 3.6; stroke-linecap: round; stroke-linejoin: round }
+    .fine { stroke-width: 2.4 }
+    .accent { stroke: #EC906D }
+  </style>
+  <rect width="1080" height="344" rx="18" class="paper"/>
+  <!-- Signature -->
+  <g transform="translate(82 77)" class="line accent" style="stroke-width:5.8">
+    <path d="M-16 2 17 -2 M-2 -17 2 17 M-10 14 11 -14 M-14 -10 14 10"/>
+  </g>
+  <text x="116" y="85" class="ink" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" font-size="23" letter-spacing="1.2">Casp3rM0</text>
+  <text x="60" y="200" class="ink" font-family="Georgia, 'Times New Roman', serif" font-size="89" letter-spacing="-3.5">Hi, I’m <tspan dx="3" font-style="italic">Poco</tspan><tspan class="clay">.</tspan></text>
+  <text x="67" y="270" class="soft" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="29" letter-spacing="1.3">你好，我是 Poco。</text>
+
+  <g class="line">
+    <!-- Desk -->
+    <path d="M566 279 Q630 276 722 278 T917 278 Q976 277 1015 279"/>
+    <path class="fine" d="M539 280 551 279 M1028 279l6 1 M664 289q34 -2 67 0 M904 288l25 -1"/>
+    <!-- Headband and far ear pad -->
+    <path class="clay" d="M736 164C717 108 747 46 817 43C889 40 928 103 912 166L901 162C912 100 877 54 818 54Q735 57 747 162Z"/>
+    <path class="clay" d="M748 136C721 130 720 182 738 186L750 187Z"/>
+    <!-- A small ghost -->
+    <path class="ghost" d="M718 245C754 216 723 145 756 95C785 51 860 52 886 102C905 139 886 205 915 235C922 243 930 244 926 252C922 263 904 259 896 255C886 250 882 270 867 268C853 267 854 252 841 257C830 262 826 268 812 261C797 252 789 269 775 265L717 264Z"/>
+    <!-- Face -->
+    <g class="ink" stroke="none" transform="rotate(7 800 158)">
+      <ellipse cx="766" cy="155" rx="5.3" ry="9.8"/>
+      <ellipse cx="811" cy="155" rx="5.5" ry="10.1"/>
+    </g>
+    <path d="M778 170q6 9 14 1"/>
+    <path class="accent fine" d="M751 166l-3 5m10 -4 -3 6 M819 174l-4 6m12 -5 -4 6m11 -6 -4 5"/>
+    <!-- Near ear pad -->
+    <path class="clay" d="M878 132C893 129 909 135 911 151C913 167 907 189 894 192L875 191Q864 187 867 161T878 132Z"/>
+    <path class="fine" d="M890 133q-11 5 -12 29t9 29 M901 151l-1 15"/>
+    <!-- Headphone cable -->
+    <path class="fine" d="M891 193c-1 26 24 47 10 70 -9 16 -41 12 -55 4"/>
+    <!-- Keyboard and hands -->
+    <path class="paper" d="M639 260Q724 257 845 261C850 261 850 272 841 274L646 274Q637 272 639 260Z"/>
+    <path class="ghost" d="M857 225C842 218 816 234 814 250C813 261 840 261 853 248"/>
+    <path class="fine" d="M788 256l13 0 M804 268l13 0"/>
+    <!-- Laptop -->
+    <path fill="#403D37" d="M637 265Q631 265 629 257L596 161Q593 151 603 151L739 153Q748 153 750 162L784 264Z"/>
+    <path class="fine" d="M607 157l135 2 34 103"/>
+    <g transform="translate(686 210) skewX(18)" class="accent" style="stroke-width:5">
+      <path d="M-16 1 16 -1M-1 -16 1 16M-12 -11 12 11M-11 12 11 -12"/>
+    </g>
+    <!-- Desk plant -->
+    <path class="fine" d="M965 239q-1 -30 14 -58 M964 228q-5 -21 -23 -33 M966 232q3 -15 27 -27"/>
+    <path class="ink" d="M972 199Q966 173 990 163Q992 187 972 199 M958 214Q938 215 932 191Q954 194 958 214 M973 221Q985 199 1006 201Q996 222 973 221"/>
+    <path class="clay" d="M941 237L987 236L981 272Q980 278 962 277Q946 277 946 270Z"/>
+    <path class="clay" d="M938 232Q960 231 989 232L988 243Q967 245 939 244Z"/>
+    <path class="fine" d="M951 253l2 13m5 -14 1 7"/>
+    <!-- Music -->
+    <path d="M932 105l-4 -29 22 -8 4 28" stroke-width="3.2"/>
+    <path class="ink" d="M932 104c-3 -5 -15 0 -12 5s13 1 12 -5 M954 95c-2 -5 -14 0 -12 5s13 1 12 -5"/>
+    <path class="accent" d="M675 79q2 20 15 20 -14 1 -16 18 -1 -17 -15 -18 14 -2 16 -20Z M642 112v14m-7 -7h14"/>
+  </g>
+</svg>
